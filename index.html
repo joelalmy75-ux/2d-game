@@ -8,7 +8,10 @@
   <title>Star Catcher — a tiny 2D arcade game</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="game.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/update.js" defer></script>
+  <script src="js/draw.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <noscript>
@@ -85,7 +88,7 @@
                 <span class="key-chip"><strong>Pause</strong> P or Esc</span>
               </div>
 
-              <button class="primary-button" id="primaryButton" type="button">Start game</button>
+              <button class="primary-button" id="primaryButton" type="button" disabled>Start game</button>
               <p class="overlay-note" id="overlayNote">60-second rounds · 3 lives · Endless replay</p>
             </div>
           </div>

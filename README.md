@@ -29,7 +29,10 @@ Your best score is stored in your browser with `localStorage`.
 
 - `index.html` — page structure and game overlay
 - `style.css` — page layout and responsive styles
-- `game.js` — canvas rendering, game loop, input, sound, and scoring
+- `js/core.js` — game state, sound, layout, HUD, and round flow
+- `js/update.js` — spawning, collisions, scoring, and effects
+- `js/draw.js` — canvas drawing for the sky, basket, stars, and rocks
+- `js/main.js` — input, main loop, and startup
 - `favicon.svg` — site icon
 
 ## Tech

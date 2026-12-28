@@ -511,6 +511,16 @@ canvas:focus {
   transform: translateY(0);
 }
 
+.primary-button:disabled,
+.primary-button:disabled:hover,
+.primary-button:disabled:active {
+  box-shadow: 0 8px 20px rgba(255, 158, 104, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  cursor: default;
+  filter: saturate(0.7);
+  opacity: 0.72;
+  transform: none;
+}
+
 .overlay-note {
   margin: 12px 0 0;
   color: #8397b8;

@@ -38,3 +38,7 @@ Your best score is stored in your browser with `localStorage`.
 ## Tech
 
 Plain HTML, CSS, and JavaScript with the Canvas 2D API. No third-party libraries, images, or fonts.
+
+## License
+
+[MIT](LICENSE)
